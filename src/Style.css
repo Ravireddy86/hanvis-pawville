@@ -1,0 +1,30 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8f6;
+  color: #183c35;
+}
+
+button {
+  cursor: pointer;
+}
+
+header {
+  background: #003b3b;
+  color: white;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+}
+
